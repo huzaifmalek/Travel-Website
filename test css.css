@@ -1,0 +1,170 @@
+/*=============== ENHANCED STYLES ===============*/
+
+/* General Enhancements */
+body {
+    font-family: 'Raleway', sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #80deea);
+    color: #333;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  /* Header & Navigation */
+  .header {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  img {
+    user-select: none;
+    pointer-events: none;
+  }
+  
+  .nav__link {
+    color: #fff;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .nav__link:hover {
+    color: #ff9800;
+    text-shadow: 0px 0px 10px rgba(255, 152, 0, 0.7);
+  }
+  
+  .home__img {
+  filter: brightness(0.8);
+  max-height: 80vh;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 4px;
+  margin-top: 4px;
+  margin-left: 4px;
+  margin-right: 4px;
+  user-select: none;
+  pointer-events: none;
+  position: relative;
+}
+
+  
+  
+  .home__data-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5);
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Buttons */
+  .button {
+    display: inline-block;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 4px 10px rgba(255, 87, 34, 0.3);
+  }
+  
+  .button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(to right, #ff5722, #d84315);
+    box-shadow: 0px 6px 15px rgba(255, 87, 34, 0.5);
+  }
+  
+  /* Cards */
+  .discover__card, .place__card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  .discover__card:hover, .place__card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Footer */
+  .footer {
+    background: #222;
+    padding: 40px 0;
+    color: #bbb;
+    text-align: center;
+  }
+  
+  .footer__social i {
+    font-size: 1.5rem;
+    color: #ff9800;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .footer__social i:hover {
+    color: #ff5722;
+  }
+  
+  /*=============== NEW ADDITIONS ===============*/
+  
+  /* Smooth Scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Animated Scroll Indicator */
+  .scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 5px;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    transition: width 0.3s ease-in-out;
+    z-index: 9999;
+  }
+  
+  /* Add Glow Effect to Buttons */
+  .button:active {
+    box-shadow: 0px 0px 15px rgba(255, 87, 34, 0.8);
+  }
+  
+  /* Image Hover Zoom Effect */
+  img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+
+  /* Section Title Styling */
+  .section__title {
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: #ff5722;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  /* Floating Action Button */
+  .floating-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 10px rgba(255, 87, 34, 0.3);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .floating-btn:hover {
+    transform: scale(1.1);
+  }
+  
